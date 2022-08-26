@@ -1,4 +1,4 @@
-Welcome to the mesh-auto-instancer-plugin documentation!
+Welcome to the Mesh Auto Instancer Tool documentation!
 
 Select a page to learn more about the plugin.
 
