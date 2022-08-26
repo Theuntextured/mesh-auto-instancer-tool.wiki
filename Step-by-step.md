@@ -1,6 +1,6 @@
-### This page will show you the basic steps to set up the plugin in a new or existing Unreal Engine 5 project.
-
 # Creating the project and activating the plugin
+
+### This page will show you the basic steps to set up the plugin in a new or existing Unreal Engine 5 project.
 
 To start, I will use the First Person Template project.
 
