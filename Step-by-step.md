@@ -6,20 +6,20 @@ To start, I will use the First Person Template project.
 
 ![image](https://user-images.githubusercontent.com/69459631/186724324-1b79e2fe-0fc8-4830-8564-c3d113e66884.png)
 
-Once it has been created, head into edit-->plugins section on the top bar, look for the plugin in Installed-->Mesh and activate it. The editor will require a restart to apply the settings.
-
-![image](https://user-images.githubusercontent.com/69459631/186726004-793cede5-7010-46e6-97b3-398b79d38594.png)
-
+Once it has been created, add the tool to the project through the Unreal Launcher.
 Now you are ready to start creating the assets!
 
 To start Create an actor of class InstanceManager to handle the instancing.
 
 ![image](https://user-images.githubusercontent.com/69459631/186726577-ba4e94db-3e30-4f7d-b05e-d8915b1f8677.png)
+
+
 ![image](https://user-images.githubusercontent.com/69459631/186726688-49019695-6819-4e0f-8822-1be52a0f022a.png)
 
 Edit it and in the class defaults, find the variable group named "Settings" and adjust them to your likings.
 
-![image](https://user-images.githubusercontent.com/69459631/186726987-53f3e112-a0d7-4151-b928-c94141439771.png)
+![image](https://user-images.githubusercontent.com/69459631/187491838-10bcf2ac-dc9a-4eee-a25a-74f48942b960.png)
+
 
 Load on Begin Play will allow the manager to load instances from the disc as soon as the level loads.
 Auto Save Delay is the time between each auto save in seconds. Set it to -1 to disable it.
