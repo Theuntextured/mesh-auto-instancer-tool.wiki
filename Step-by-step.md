@@ -17,6 +17,7 @@ To start Create an actor of class InstanceManager to handle the instancing.
 ![image](https://user-images.githubusercontent.com/69459631/186726688-49019695-6819-4e0f-8822-1be52a0f022a.png)
 
 Edit it and in the class defaults, find the variable group named "Settings" and adjust them to your likings.
+MaxInstancesPerInstancer indicates the maximum amount of instances that a single instanced static mesh can have. Having it too low will reduce the benefit of this tool while having it too high will increase lag when adding new actors to an already numerous amount. Default = 1000
 
 ![image](https://user-images.githubusercontent.com/69459631/187491838-10bcf2ac-dc9a-4eee-a25a-74f48942b960.png)
 
