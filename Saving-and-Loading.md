@@ -17,6 +17,7 @@ In order to save, you can call the SaveEvent function in the instance manager. F
 ## Loading the instances
 
 If you, for some reason, do not want the instances to be spawned when the manager is constructed, then you can disable LoadOnBeginPlay in the InstanceManager.
+
 ![image](https://user-images.githubusercontent.com/69459631/187781274-d90a0fbe-89c6-4b43-b727-0d4f935311df.png)
 
 You will then be able to call it with the LoadSave function.
