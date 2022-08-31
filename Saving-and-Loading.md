@@ -1,4 +1,4 @@
-## NOTE
+## **NOTE**
 
 The project being used here is the one created in the [step-by-step page](https://github.com/Theuntextured/mesh-auto-instancer-tool/wiki/Step-by-step) of this wiki, so if you are confused on some content, be sure to go back to that page!
 
