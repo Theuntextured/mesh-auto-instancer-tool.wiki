@@ -5,7 +5,7 @@ This page will show you the basic steps to set up the tool in a new or existing 
 
 Blueprint classes now have BP_ as a prefix, so any name of actor type in this documentation will have BP_ as a prefix in the files. (eg. InstanceManager becomes BP_InstanceManager)
 
-##Adding the tool to the project
+## Adding the tool to the project
 
 To start, I will use the First Person Template project.
 
@@ -14,7 +14,7 @@ To start, I will use the First Person Template project.
 Once it has been created, create a project from the ActorInstancerTool template project and to add the tool to the project migrate the folder named MeshAutoInstancer (located inside the ActorAutoInstancerTool folder) to your project.
 Now you are ready to start creating the assets!
 
-##Creating an isntance manager
+## Creating an isntance manager
 
 To start Create an actor of class InstanceManager to handle the instancing.
 
@@ -35,7 +35,7 @@ Save debug will print to screen information about saving and loading (dev only).
 
 Now place the manager anywhere in the level to use it.
 
-##Creating an instanced actor
+## Creating an instanced actor
 
 You can now create (or use) an actor, I will call the first one FullInstance_Example
 
@@ -49,7 +49,7 @@ Set the static mesh, material and location to your need. This will be the mesh t
 
 ![image](https://user-images.githubusercontent.com/69459631/186728758-3f5e3329-05a1-429a-9108-951ddfa3d5bc.png)
 
-###Material
+### Material
 
 Remember that the material has to be set to "Used with Instanced Static Meshes" in its settings, as shown: 
 
@@ -62,7 +62,7 @@ In the class defaults, find the instancing settings and adjust them as you wish.
 As of the instance type, mesh only will keep the actor in the level but it will only hide the static mesh to replace it with an instanced static mesh. The actor type will remove the actor completely and replace it with an instance. Mesh only may result useful if the actor should have functionality **while** it is in its instanced form, otherwise, actor type will be more efficient.
 Note: Only actors that fully instance will be saved automatically by the plugin.
 
-##Interacting with the actor
+## Interacting with the actor
 
 To add functionality to the actor, you can override the Interact function.
 
