@@ -1,6 +1,10 @@
 # Creating the project setting up the tool
 This page will show you the basic steps to set up the tool in a new or existing Unreal Engine 5 project.
 
+##NOTE
+
+Blueprint classes now have BP_ as a prefix, so any name of actor type in this documentation will have BP_ as a prefix in the files. (eg. InstanceManager becomes BP_InstanceManager)
+
 ##Adding the tool to the project
 
 To start, I will use the First Person Template project.
