@@ -1,13 +1,16 @@
 # Creating the project setting up the tool
+This page will show you the basic steps to set up the tool in a new or existing Unreal Engine 5 project.
 
-### This page will show you the basic steps to set up the tool in a new or existing Unreal Engine 5 project.
+##Adding the tool to the project
 
 To start, I will use the First Person Template project.
 
 ![image](https://user-images.githubusercontent.com/69459631/186724324-1b79e2fe-0fc8-4830-8564-c3d113e66884.png)
 
-Once it has been created, add the tool to the project through the Unreal Launcher.
+Once it has been created, create a project from the ActorInstancerTool template project and to add the tool to the project migrate the folder named MeshAutoInstancer (located inside the ActorAutoInstancerTool folder) to your project.
 Now you are ready to start creating the assets!
+
+##Creating an isntance manager
 
 To start Create an actor of class InstanceManager to handle the instancing.
 
@@ -26,11 +29,9 @@ Load on Begin Play will allow the manager to load instances from the disc as soo
 Auto Save Delay is the time between each auto save in seconds. Set it to -1 to disable it.
 Save debug will print to screen information about saving and loading (dev only).
 
-To allow the manager to save in a custom location, override the GetSaveName function.
-
-![image](https://user-images.githubusercontent.com/69459631/186727766-6d39b46f-1660-4993-a378-0d1ff856a1bb.png)
-
 Now place the manager anywhere in the level to use it.
+
+##Creating an instanced actor
 
 You can now create (or use) an actor, I will call the first one FullInstance_Example
 
@@ -44,6 +45,8 @@ Set the static mesh, material and location to your need. This will be the mesh t
 
 ![image](https://user-images.githubusercontent.com/69459631/186728758-3f5e3329-05a1-429a-9108-951ddfa3d5bc.png)
 
+###Material
+
 Remember that the material has to be set to "Used with Instanced Static Meshes" in its settings, as shown: 
 
 ![image](https://user-images.githubusercontent.com/69459631/186732490-f5eb891e-a6cd-4863-982a-7f4655e1649b.png)
@@ -54,6 +57,8 @@ In the class defaults, find the instancing settings and adjust them as you wish.
 
 As of the instance type, mesh only will keep the actor in the level but it will only hide the static mesh to replace it with an instanced static mesh. The actor type will remove the actor completely and replace it with an instance. Mesh only may result useful if the actor should have functionality **while** it is in its instanced form, otherwise, actor type will be more efficient.
 Note: Only actors that fully instance will be saved automatically by the plugin.
+
+##Interacting with the actor
 
 To add functionality to the actor, you can override the Interact function.
 
@@ -67,6 +72,7 @@ When implementing functionality, call the parent function for events:
 For this example, the only functionality I have implemented is a print string.
 
 ![image](https://user-images.githubusercontent.com/69459631/186730118-3daa50e3-fe2a-4812-a1f5-ef3d07cde013.png)
+
 
 To interact with the actor, apply point damage to it with damage type Damage_Interact. To remove it, you use damage type Damage_Destroy. I did this using a line trace in the player character.
 
