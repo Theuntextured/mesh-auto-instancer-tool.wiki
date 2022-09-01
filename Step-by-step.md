@@ -1,6 +1,6 @@
 # Creating the project setting up the tool
 
-### This page will show you the basic steps to set up the plugin in a new or existing Unreal Engine 5 project.
+### This page will show you the basic steps to set up the tool in a new or existing Unreal Engine 5 project.
 
 To start, I will use the First Person Template project.
 
