@@ -1,4 +1,4 @@
-# Creating the project and activating the plugin
+# Creating the project setting up the tool
 
 ### This page will show you the basic steps to set up the plugin in a new or existing Unreal Engine 5 project.
 
