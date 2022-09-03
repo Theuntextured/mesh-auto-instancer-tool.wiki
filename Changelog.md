@@ -1,5 +1,5 @@
 ## V1.2.0 5.0
-### majour changes
+### Major changes
 
 * Added support for foliage
 
