@@ -1,6 +1,6 @@
 This page will show you how to convert instances from a FoliageInstancedStaticMeshComponent to an interactable instanced actor.
 
-##Setting up the manager
+## Setting up the manager
 
 Since update V1.2.0 5.0, You will find a new variable in the BP_InstanceManager class. This is a map called FolaigeAcors:
 
@@ -9,6 +9,8 @@ Since update V1.2.0 5.0, You will find a new variable in the BP_InstanceManager 
 This will map what mesh will be converted into what actor. So following from the [step-by-step page](https://github.com/Theuntextured/mesh-auto-instancer-tool/wiki/Step-by-step), where we created an actor using the cone mesh, we can set the map to be mapping from mesh Cone to FullInstance_Example class, as shown:
 
 ![image](https://user-images.githubusercontent.com/69459631/188278470-7b536c1d-83ad-4203-ada8-035f02e4f0ba.png)
+
+## Setting up foliage
 
 Now create a static mesh foliage, I will call mine InstanfcedStaticMeshFoliage_Example. Then set the mesh to what has been set in the map, in this case "cone" and set the component class to BP_ActorInstancingToolFoliageInstancedStaticMeshComponent. (Yes, very long name)
 
